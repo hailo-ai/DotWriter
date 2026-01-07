@@ -32,8 +32,9 @@ set(HEADERS
     "lib/Util.h"
 )
 
-add_library(${PROJECT_NAME} STATIC ${FILES})
+add_library(${PROJECT_NAME} SHARED ${FILES})
 set_target_properties(${PROJECT_NAME} PROPERTIES
+    SOVERSION "1.0"
     PUBLIC_HEADER "${HEADERS}"
     OUTPUT_NAME "dotwriter"
     CXX_STANDARD              14
